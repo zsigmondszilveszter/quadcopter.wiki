@@ -5,3 +5,4 @@ The chapter 5 of the book talks about the building of a temporary system. This t
 The automated script for building this temporary system is the docs/build_temporary_system.sh. 
 
     version_check.sh - checks the host system for needed packages and their versions.
+    wget_list - list of needed LFS packages download location
